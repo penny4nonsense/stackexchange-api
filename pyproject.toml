@@ -1,0 +1,17 @@
+[project]
+name = "stackexchange-api"
+version = "0.1.0"
+description = "FastAPI service exposing Stack Exchange search over local Elasticsearch"
+authors = [{ name = "Jason Parker" }]
+license = { text = "MIT" }
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "elasticsearch==8.13.0",
+    "python-dotenv",
+    "pytest>=9.1.1",
+    "httpx>=0.28.1",
+    "httpx2>=2.4.0",
+    "requests>=2.34.2",
+]
